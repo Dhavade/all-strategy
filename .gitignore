@@ -1,0 +1,4 @@
+__pycache__/
+# your own entries stay on this computer
+data/*.json
+data/*.tmp
